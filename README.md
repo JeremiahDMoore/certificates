@@ -35,3 +35,6 @@ https://www.freecodecamp.org/certification/jdmoore/javascript-algorithms-and-dat
 ### freeCodeCamp - Responsive Web Design
 issued Sep 2020<br> 
 https://www.freecodecamp.org/certification/jdmoore/responsive-web-design
+
+### Oak Academy - Firebase Certificate
+https://github.com/JeremiahDMoore/certificates/blob/master/Oak-Academy-Firebase-Certificate.pdf
